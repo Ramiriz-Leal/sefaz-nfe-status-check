@@ -10,4 +10,3 @@ This is a check written in Python, developed from scratch. It is being improved 
 
 - [GitHub](https://github.com/Ramiriz-Leal?tab=repositories)
 - [Linkedin](https://www.linkedin.com/in/ramiriz-leal/)
-- [Instagram](https://instagram.com/ramiriz.js?igshid=MjEwN2IyYWYwYw==)
